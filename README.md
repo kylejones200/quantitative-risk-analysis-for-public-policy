@@ -1,7 +1,7 @@
 # Quantitative Risk Analysis for Public Policy
 
-**Published:** draft
-**Medium:** [https://medium.com/@kyle-t-jones/quantitative-risk-analysis-for-public-policy-4dc59c076e0f](https://medium.com/@kyle-t-jones/quantitative-risk-analysis-for-public-policy-4dc59c076e0f)
+Published: draft
+Medium: [https://medium.com/@kyle-t-jones/quantitative-risk-analysis-for-public-policy-4dc59c076e0f](https://medium.com/@kyle-t-jones/quantitative-risk-analysis-for-public-policy-4dc59c076e0f)
 
 ## About
 

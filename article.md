@@ -85,14 +85,12 @@ import pandas as pd
 import numpy as np
 import matplotlib.pyplot as plt
 import seaborn as sns
-```
 
-``` 
+
 # Load the dataset
 data = pd.read_csv('infrastructure_project_data.csv')
-```
 
-``` 
+
 # Display the first few rows
 print(data.head())
 ```
@@ -105,16 +103,14 @@ Step 1: Define Probability Distributions
 # Define probability distributions for uncertain variables
 num_simulations = 10000
 discount_rate = 0.03  # 3% Discount Rate
-```
 
-``` 
+
 # Construction Costs: Normally distributed with mean and standard deviation
 construction_costs = np.random.normal(data['construction_costs'].mean(), 
                                       data['construction_costs'].std(), 
                                       num_simulations)
-```
 
-``` 
+
 # Revenue: Triangular distribution (Min, Mode, Max)
 revenue = np.random.triangular(data['revenue'].min(), 
                                data['revenue'].mean(), 
@@ -126,9 +122,8 @@ Step 2: Calculate Net Present Value (NPV)
 ``` 
 # Calculate Present Value of Costs and Revenues
 npv = (revenue - construction_costs) / (1 + discount_rate) ** data['year']
-```
 
-``` 
+
 # Calculate NPV for each simulation
 total_npv = npv.sum(axis=0)
 print(f'Mean NPV: ${total_npv.mean():,.2f}')

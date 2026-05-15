@@ -1,3 +1,8 @@
+---
+canonical_link: "https://medium.com/p/4dc59c076e0f"
+date_exported_from_medium: "November 10, 2025"
+---
+
 # Quantitative Risk Analysis for Public Policy Quantitative Risk Analysis (QRA) quantifies uncertainty in public policy
 decisions, enabling policymakers to assess potential risks...
 
@@ -138,7 +143,3 @@ plt.ylabel('Frequency')
 plt.savefig('npv_distribution.png')
 plt.show()
 ```
-
-\ [View original.](https://medium.com/p/4dc59c076e0f)
-
-Exported from [Medium](https://medium.com) on November 10, 2025.

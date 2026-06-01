@@ -11,14 +11,7 @@ Quantitative Risk Analysis (QRA) quantifies uncertainty in public policy decisio
 
 This chapter explains the principles of quantitative risk analysis, explores real-world examples, and demonstrates how to conduct QRA using Python. It includes a detailed case study on evaluating the financial risk of a public infrastructure project, showing how QRA guides strategic policy decisions.
 
-## About
 
-Place the code for this article in this repository.
-The original article export is saved as `article.md`.
-
-## Files
-
-Add your `.ipynb`, `.py`, `.yaml`, `.js`, `.ts`, or other project files here.
 
 ## Disclaimer
 
